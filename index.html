@@ -1,17 +1,31 @@
 <!doctype html>
-<html lang="es-ES" class="flow">
+<html lang="es-ES" class="no-js flow">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <script>document.documentElement.classList.add('js');</script>
-  <title>Abraham Mantilla · Desarrollo web para negocios en España</title>
-  <meta name="description" content="Creo y actualizo webs para negocios con fundamentos de marketing, para que transmitan autoridad y te traigan clientes. Desde Almería, para toda España. Diagnóstico gratis.">
-  <meta name="theme-color" content="#0b0d0c">
-  <meta name="color-scheme" content="dark">
+  <title>Abraham Mantilla · Embudos rápidos y webs que venden</title>
+  <meta name="description" content="Opt-in, VSL, GoHighLevel, Email Marketing en Vercel y webs empresariales en código puro. Desde 190 €. España y LATAM. Guardia 24/7.">
+  <meta name="theme-color" content="#08090c">
+  <meta name="color-scheme" content="dark light">
+  <script>
+  (function (h) {
+    h.className = h.className.replace(/\bno-js\b/, 'js');
+    try {
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) h.className += ' fx fx-on';
+    } catch (e) {}
+    try {
+      if (window.localStorage.getItem('am_theme') === 'light') {
+        h.setAttribute('data-theme', 'light');
+        var tc = document.querySelector('meta[name="theme-color"]');
+        if (tc) tc.setAttribute('content', '#f8f7f5');
+      }
+    } catch (e) {}
+  })(document.documentElement);
+  </script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:title" content="Abraham Mantilla · Tu negocio merece una web a su altura">
-  <meta property="og:description" content="Webs para negocios locales, landings de venta y SEO local, con fundamentos de marketing. Diagnóstico gratis por WhatsApp.">
+  <meta property="og:title" content="Abraham Mantilla · Embudos rápidos y webs que venden">
+  <meta property="og:description" content="Opt-in, VSL, GoHighLevel, Email Marketing en Vercel y webs empresariales en código puro. Desde 190 €.">
   <link rel="canonical" href="https://abraham-mantilla.vercel.app/">
   <meta property="og:url" content="https://abraham-mantilla.vercel.app/">
   <meta property="og:image" content="https://abraham-mantilla.vercel.app/assets/img/brand/og.jpg">
@@ -20,8 +34,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/flow.css">
   <script type="application/ld+json">
@@ -29,422 +43,539 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Abraham Mantilla",
-    "jobTitle": "Desarrollo web para negocios",
+    "jobTitle": "Desarrollador web, embudos de lanzamiento y automatización GoHighLevel",
+    "email": "mailto:amantiell.sd@gmail.com",
     "telephone": "+34643389239",
+    "url": "https://abraham-mantilla.vercel.app/",
+    "image": "https://abraham-mantilla.vercel.app/assets/img/brand/abraham-400.webp",
     "address": { "@type": "PostalAddress", "addressLocality": "Almería", "addressCountry": "ES" },
-    "areaServed": { "@type": "Country", "name": "España" },
-    "knowsAbout": ["Desarrollo web", "Webs para negocios locales", "Landings de venta", "SEO local", "Automatizaciones", "Hosting y mantenimiento"]
+    "areaServed": ["España", "Colombia", "México", "Latinoamérica"],
+    "knowsAbout": ["Landings Opt-in y VSL", "GoHighLevel", "Email Marketing", "Vercel", "Desarrollo web en código puro", "Meta Pixel y Conversions API", "Microsoft Clarity", "Webs empresariales"]
   }
   </script>
 </head>
 <body>
-  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <header class="cabecera" data-cabecera>
-    <div class="contenedor cabecera__fila">
-      <a class="marca" href="#inicio" aria-label="Abraham Mantilla, volver al inicio">
-        <span class="marca__aro" aria-hidden="true"><span>AM</span></span>
-        <span class="marca__nombre">Abraham Mantilla</span>
+  <!-- ==================== CABECERA ULTRA-LIMPIA ==================== -->
+  <header class="header" data-cabecera>
+    <div class="wrap header__row">
+      <a class="brand" href="#inicio" aria-label="Abraham Mantilla, volver al inicio">
+        <span class="brand__avatar" aria-hidden="true">
+          <img src="assets/img/brand/abraham-400.webp" alt="" width="28" height="28" decoding="async">
+        </span>
+        <span class="brand__name">Abraham Mantilla</span>
       </a>
-      <nav class="cabecera__nav" aria-label="Secciones">
-        <a href="#proyectos">Proyectos</a>
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#proceso">Proceso</a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#casos">Casos</a>
+        <a href="#tarifas">Tarifas</a>
+        <a href="#ventajas">Stack</a>
+        <a href="#faq">FAQ</a>
       </nav>
-      <a class="boton boton--claro boton--mini" href="https://wa.me/34643389239?text=Hola%20Abraham%2C%20me%20gustar%C3%ADa%20un%20diagn%C3%B3stico%20gratis%20de%20mi%20web." target="_blank" rel="noopener">
-        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
-        <span>Diagnóstico gratis</span>
-        <span class="sr">(abre WhatsApp)</span>
-      </a>
+
+      <div class="header__actions">
+        <button type="button" class="theme-toggle" data-tema aria-label="Cambiar entre modo oscuro y claro" aria-pressed="false" title="Cambiar tema">
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button type="button" class="btn btn--primary btn--sm" data-abrir-cotizar>
+          <span>Cotizar</span>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+        </button>
+      </div>
     </div>
+    <span class="header__progress" data-progreso aria-hidden="true"></span>
   </header>
 
   <main id="contenido">
 
-    <section class="heroe" id="inicio" aria-labelledby="heroe-titulo" data-vida>
-      <div class="aurora aurora--heroe" aria-hidden="true"><div class="aurora__cielo"><span></span><span></span></div></div>
-      <div class="contenedor heroe__rejilla">
-        <div class="heroe__texto">
-          <p class="etiqueta" data-intro style="--i:0">Desarrollo web para negocios · Almería, toda España</p>
-          <h1 class="heroe__titulo" id="heroe-titulo" data-intro style="--i:1">Tu negocio merece una web <em>a&nbsp;su&nbsp;altura</em>.</h1>
-          <p class="heroe__sub" data-intro style="--i:2">Creo y actualizo webs con fundamentos de marketing para que transmitan autoridad y te traigan clientes.</p>
-          <div class="heroe__acciones" data-intro style="--i:3">
-            <a class="boton boton--claro" href="https://wa.me/34643389239?text=Hola%20Abraham%2C%20me%20gustar%C3%ADa%20un%20diagn%C3%B3stico%20gratis%20de%20mi%20web." target="_blank" rel="noopener">
-              <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
-              <span>Pide tu diagnóstico gratis</span>
-              <span class="sr">(abre WhatsApp)</span>
-            </a>
-            <a class="enlace-flecha" href="#proyectos">
-              <span>Ver proyectos</span>
-              <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M18 13l-6 6-6-6"/></svg>
-            </a>
-          </div>
-          <ul class="heroe__pruebas" data-intro style="--i:4" aria-label="Resultados destacados">
-            <li><span class="punto" aria-hidden="true"></span>+15.000&nbsp;$ vendidos en un lanzamiento</li>
-            <li><span class="punto" aria-hidden="true"></span>Hasta 30 contactos al día para un negocio local</li>
-          </ul>
-        </div>
-
-        <div class="heroe__emblema">
-          <div class="medallon" id="medallon" aria-hidden="true" data-intro style="--i:2">
-            <span class="medallon__aros">
-              <svg class="medallon__leyenda" viewBox="0 0 200 200" focusable="false">
-                <defs><path id="medallon-circulo" d="M100 100m-88 0a88 88 0 1 1 176 0a88 88 0 1 1-176 0"/></defs>
-                <text><textPath href="#medallon-circulo" textLength="548" lengthAdjust="spacing">ABRAHAM MANTILLA · DESARROLLO WEB · ALMERÍA ·</textPath></text>
-              </svg>
-              <svg class="medallon__banda" viewBox="0 0 200 200" focusable="false">
-                <defs>
-                  <linearGradient id="medallon-esmeralda" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0" stop-color="#0d3a2b"/><stop offset=".36" stop-color="#1f8a65"/><stop offset=".5" stop-color="#b9f2d6"/>
-                    <stop offset=".64" stop-color="#2ea57b"/><stop offset="1" stop-color="#0d3a2b"/>
-                  </linearGradient>
-                </defs>
-                <circle class="medallon__linea" cx="100" cy="100" r="77" fill="none" stroke="url(#medallon-esmeralda)" stroke-width="1.6" pathLength="100"/>
-              </svg>
-              <svg class="medallon__marcas" viewBox="0 0 200 200" focusable="false">
-                <circle cx="100" cy="100" r="70" fill="none" stroke="#5bcb9f" stroke-opacity=".55" stroke-width="1" stroke-dasharray=".5 3.4"/>
-              </svg>
-            </span>
-            <span class="medallon__mono" id="medallon-mono">AM</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="seccion" id="proyectos" aria-labelledby="proyectos-titulo" data-vida>
-      <div class="contenedor">
-        <header class="seccion__cabeza">
-          <p class="etiqueta etiqueta--linea" data-revela>01 · Proyectos</p>
-          <h2 class="titulo-2" id="proyectos-titulo" data-lineas>Webs que ya trabajan para sus negocios.</h2>
-          <p class="seccion__intro" data-revela>
-            <span class="solo-raton">Pasa el cursor por una portada para verla en grande. Haz clic para visitar la web.</span>
-            <span class="solo-tactil">Desliza para ver más y toca una portada para visitar la web.</span>
+    <!-- ==================== HÉROE DE IMPACTO EN 2 SEGUNDOS ==================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title" data-vida>
+      <div class="hero__aura" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="hero__head">
+          <p class="availability" data-intro style="--i:0">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>España &amp; LATAM · Guardia 24/7</span>
           </p>
-        </header>
 
-        <ul class="galeria" data-galeria aria-label="Proyectos">
-          <li class="obra is-activa" data-obra="laminaspro">
-            <a class="obra__enlace" href="https://laminaspro.com/" target="_blank" rel="noopener">
-              <div class="obra__media" data-flip-id="media-laminaspro">
-                <div class="obra__barra" aria-hidden="true"><i></i><i></i><i></i><span>laminaspro.com</span></div>
-                <picture>
-                  <source media="(max-width: 1023px)" srcset="assets/img/covers/laminaspro-m-480.webp 480w, assets/img/covers/laminaspro-m-720.webp 720w" sizes="84vw" width="720" height="960">
-                  <img src="assets/img/covers/laminaspro-960.webp" srcset="assets/img/covers/laminaspro-960.webp 960w, assets/img/covers/laminaspro-1600.webp 1600w" sizes="(min-width: 1024px) 60vw, 84vw" width="1600" height="900" alt="Portada de la web de LáminasPro" loading="lazy" decoding="async">
-                </picture>
-              </div>
-              <div class="obra__cabecera" data-flip-id="cabecera-laminaspro">
-                <p class="obra__tipo">Web de servicios · Almería</p>
-                <h3 class="obra__nombre">LáminasPro</h3>
-              </div>
-              <div class="obra__detalle">
-                <p class="obra__desc">Web creada desde cero para un instalador de láminas solares, con el SEO local trabajado al detalle.</p>
-                <p class="obra__dato"><strong>30</strong><span>Hasta 30 contactos al día, a los seis meses de publicarla.</span></p>
-                <ul class="obra__etiquetas" aria-label="Qué hice"><li>Diseño</li><li>Desarrollo</li><li>SEO local</li></ul>
-                <span class="obra__ir">Visitar laminaspro.com <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17"/><path d="M8 7h9v9"/></svg></span>
-              </div>
-              <span class="sr">(se abre en una pestaña nueva)</span>
+          <h1 class="hero__title" id="hero-title" data-intro style="--i:1">
+            Embudos rápidos. Webs que <em>venden</em>.
+          </h1>
+
+          <p class="hero__lead" data-intro style="--i:2">
+            Opt-in, GoHighLevel, Email y webs en Vercel sin WordPress. <b>Desde 190&nbsp;€</b>.
+          </p>
+
+          <div class="hero__cta" data-intro style="--i:3">
+            <button type="button" class="btn btn--primary" data-abrir-cotizar>
+              <span>Cotizar en 30&nbsp;s</span>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+            </button>
+            <a class="btn btn--secondary hero__wa" href="https://wa.me/34643389239?text=Hola%20Abraham%2C%20vengo%20de%20tu%20portafolio%20y%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+              <span>WhatsApp directo</span>
             </a>
-          </li>
+          </div>
+        </div>
 
-          <li class="obra" data-obra="circulo-gold">
-            <a class="obra__enlace" href="https://shenoa-bootcamp.vercel.app/" target="_blank" rel="noopener">
-              <div class="obra__media" data-flip-id="media-circulo-gold">
-                <div class="obra__barra" aria-hidden="true"><i></i><i></i><i></i><span>circulo-gold · landing</span></div>
-                <picture>
-                  <source media="(max-width: 1023px)" srcset="assets/img/covers/circulo-gold-m-480.webp 480w, assets/img/covers/circulo-gold-m-720.webp 720w" sizes="84vw" width="720" height="960">
-                  <img src="assets/img/covers/circulo-gold-960.webp" srcset="assets/img/covers/circulo-gold-960.webp 960w, assets/img/covers/circulo-gold-1600.webp 1600w" sizes="(min-width: 1024px) 60vw, 84vw" width="1600" height="900" alt="Portada de la landing de Círculo Gold" loading="lazy" decoding="async">
-                </picture>
-              </div>
-              <div class="obra__cabecera" data-flip-id="cabecera-circulo-gold">
-                <p class="obra__tipo">Landing de lanzamiento · Curso online</p>
-                <h3 class="obra__nombre">Círculo Gold</h3>
-              </div>
-              <div class="obra__detalle">
-                <p class="obra__desc">Embudo de lanzamiento para el curso de Shenoa sobre joyería, oro y esmeraldas.</p>
-                <p class="obra__dato"><strong>+15.000&nbsp;$</strong><span>vendidos en el lanzamiento, con un 61&nbsp;% de las visitas registradas.</span></p>
-                <ul class="obra__etiquetas" aria-label="Qué hice"><li>Embudo</li><li>Diseño</li><li>Desarrollo</li></ul>
-                <span class="obra__ir">Visitar la landing <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17"/><path d="M8 7h9v9"/></svg></span>
-              </div>
-              <span class="sr">(se abre en una pestaña nueva)</span>
-            </a>
-          </li>
+        <!-- Mecanismo Único Interactivo (cero copy ajeno, cero repetición con #casos) -->
+        <div class="mech" data-mech data-intro style="--i:4">
+          <div class="mech__bar">
+            <div class="mech__tabs" role="tablist" aria-label="Arquitectura según tipo de proyecto">
+              <button type="button" class="mech__tab is-active" role="tab" aria-selected="true" aria-controls="mech-lanz" id="mtab-lanz" data-mech-tab="lanz">
+                <span>Lanzamiento &amp; GHL</span>
+              </button>
+              <button type="button" class="mech__tab" role="tab" aria-selected="false" aria-controls="mech-emp" id="mtab-emp" data-mech-tab="emp">
+                <span>Web Empresarial</span>
+              </button>
+            </div>
+            <span class="mech__env"><i aria-hidden="true"></i>Vercel Edge · 0 plugins</span>
+          </div>
 
-          <li class="obra" data-obra="autoglassbox">
-            <a class="obra__enlace" href="https://www.autoglassbox.com/" target="_blank" rel="noopener">
-              <div class="obra__media" data-flip-id="media-autoglassbox">
-                <div class="obra__barra" aria-hidden="true"><i></i><i></i><i></i><span>autoglassbox.com</span></div>
-                <picture>
-                  <source media="(max-width: 1023px)" srcset="assets/img/covers/autoglassbox-m-480.webp 480w, assets/img/covers/autoglassbox-m-720.webp 720w" sizes="84vw" width="720" height="960">
-                  <img src="assets/img/covers/autoglassbox-960.webp" srcset="assets/img/covers/autoglassbox-960.webp 960w, assets/img/covers/autoglassbox-1600.webp 1600w" sizes="(min-width: 1024px) 60vw, 84vw" width="1600" height="900" alt="Portada de la web de AutoglassBox" loading="lazy" decoding="async">
-                </picture>
+          <!-- Flujo 1: Lanzamiento -->
+          <div class="mech__panel is-active" id="mech-lanz" role="tabpanel" aria-labelledby="mtab-lanz" data-mech-panel="lanz">
+            <ol class="mech__flow" aria-label="Flujo de embudo de lanzamiento">
+              <li class="is-core">
+                <span class="mech__step">01</span>
+                <b>Opt-in / VSL</b>
+                <small>Landing Vercel · &lt; 2s</small>
+              </li>
+              <li>
+                <span class="mech__step">02</span>
+                <b>Gracias &amp; Wizard</b>
+                <small>Cualificación + filtro</small>
+              </li>
+              <li>
+                <span class="mech__step">03</span>
+                <b>GoHighLevel</b>
+                <small>Webhooks + CRM</small>
+              </li>
+              <li>
+                <span class="mech__step">04</span>
+                <b>Email &amp; Tracking</b>
+                <small>SPF/DKIM · CAPI · Clarity</small>
+              </li>
+            </ol>
+            <div class="mech__foot">
+              <div class="mech__kpis">
+                <span><b>&lt; 2s</b> carga móvil</span>
+                <span><b>24/7</b> guardia clave</span>
+                <span><b>Desde 190 €</b> piloto</span>
               </div>
-              <div class="obra__cabecera" data-flip-id="cabecera-autoglassbox">
-                <p class="obra__tipo">Web de taller · Albox, Almería</p>
-                <h3 class="obra__nombre">AutoglassBox</h3>
-              </div>
-              <div class="obra__detalle">
-                <p class="obra__desc">Taller de lunas, tintado y pulido de faros. Mi parte fue el desarrollo de la web y el SEO.</p>
-                <p class="obra__dato obra__dato--texto"><span>Más clientes habituales, que llegan por la confianza y la autoridad que transmite en su zona.</span></p>
-                <ul class="obra__etiquetas" aria-label="Qué hice"><li>Desarrollo</li><li>SEO local</li></ul>
-                <span class="obra__ir">Visitar autoglassbox.com <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17"/><path d="M8 7h9v9"/></svg></span>
-              </div>
-              <span class="sr">(se abre en una pestaña nueva)</span>
-            </a>
-          </li>
+              <button type="button" class="mech__cta" data-abrir-cotizar="Ecosistema de lanzamiento (Opt-in / VSL + Gracias + GHL)">Cotizar este flujo →</button>
+            </div>
+          </div>
 
-          <li class="obra" data-obra="menigar">
-            <a class="obra__enlace" href="https://menigar-taller-prototye.vercel.app/index.html" target="_blank" rel="noopener">
-              <div class="obra__media" data-flip-id="media-menigar">
-                <div class="obra__barra" aria-hidden="true"><i></i><i></i><i></i><span>menigar · prototipo</span></div>
-                <picture>
-                  <source media="(max-width: 1023px)" srcset="assets/img/covers/menigar-m-480.webp 480w, assets/img/covers/menigar-m-720.webp 720w" sizes="84vw" width="720" height="960">
-                  <img src="assets/img/covers/menigar-960.webp" srcset="assets/img/covers/menigar-960.webp 960w, assets/img/covers/menigar-1600.webp 1600w" sizes="(min-width: 1024px) 60vw, 84vw" width="1600" height="900" alt="Portada del prototipo de la nueva web de Menigar" loading="lazy" decoding="async">
-                </picture>
+          <!-- Flujo 2: Web Empresarial -->
+          <div class="mech__panel" id="mech-emp" role="tabpanel" aria-labelledby="mtab-emp" data-mech-panel="emp" hidden>
+            <ol class="mech__flow" aria-label="Flujo de web empresarial">
+              <li>
+                <span class="mech__step">01</span>
+                <b>SEO &amp; Marca</b>
+                <small>Búsqueda local</small>
+              </li>
+              <li class="is-core">
+                <span class="mech__step">02</span>
+                <b>Web a medida</b>
+                <small>Sin WordPress lento</small>
+              </li>
+              <li>
+                <span class="mech__step">03</span>
+                <b>Catálogo / Oferta</b>
+                <small>Directa o +1.640 fichas</small>
+              </li>
+              <li>
+                <span class="mech__step">04</span>
+                <b>Presupuesto</b>
+                <small>WhatsApp / CRM</small>
+              </li>
+            </ol>
+            <div class="mech__foot">
+              <div class="mech__kpis">
+                <span><b>0</b> plugins rotos</span>
+                <span><b>SEO</b> técnico limpio</span>
+                <span><b>24 h</b> precio cerrado</span>
               </div>
-              <div class="obra__cabecera" data-flip-id="cabecera-menigar">
-                <p class="obra__tipo">Rediseño en curso · Madrid</p>
-                <h3 class="obra__nombre">Menigar</h3>
-              </div>
-              <div class="obra__detalle">
-                <p class="obra__desc">Taller de electrónica del automóvil desde 1989. Su web tenía más de 800 subpáginas y problemas de SEO; preparo el prototipo con un buscador de piezas y averías.</p>
-                <p class="obra__dato"><strong>800+</strong><span>subpáginas que pasan a ordenarse en un solo buscador.</span></p>
-                <ul class="obra__etiquetas" aria-label="Qué hago"><li>Prototipo</li><li>Experiencia de usuario</li><li>SEO</li></ul>
-                <span class="obra__ir">Ver el prototipo <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17"/><path d="M8 7h9v9"/></svg></span>
-              </div>
-              <span class="sr">(se abre en una pestaña nueva)</span>
-            </a>
-          </li>
+              <button type="button" class="mech__cta" data-abrir-cotizar="Web empresarial en código puro">Cotizar este flujo →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <li class="obra obra--tuya" data-obra="tu-web">
-            <a class="obra__enlace" href="https://wa.me/34643389239?text=Hola%20Abraham%2C%20vengo%20de%20tu%20portafolio%20y%20quiero%20mi%20pr%C3%B3xima%20web." target="_blank" rel="noopener">
-              <div class="obra__media obra__media--tuya" data-flip-id="media-tu-web">
-                <div class="obra__barra" aria-hidden="true"><i></i><i></i><i></i><span>tunegocio.es</span></div>
-                <div class="tuya" aria-hidden="true">
-                  <span class="tuya__medallon"><span>AM</span></span>
-                  <span class="tuya__titulo">Tu negocio, <em>aquí</em>.</span>
-                  <span class="tuya__lineas"><i></i><i></i></span>
+    <!-- ==================== MARQUEE DE STACK + 4 CIFRAS DE GOLPE ==================== -->
+    <div class="ticker" aria-hidden="true" data-vida>
+      <div class="ticker__track">
+        <span>Opt-in &amp; VSL</span><i>·</i>
+        <span>GoHighLevel</span><i>·</i>
+        <span>Email Marketing</span><i>·</i>
+        <span>Vercel &lt; 2s</span><i>·</i>
+        <span>Meta CAPI</span><i>·</i>
+        <span>Clarity</span><i>·</i>
+        <span>Webs en Código Puro</span><i>·</i>
+        <span>Guardia 24/7</span><i>·</i>
+        <span>Desde 190 €</span><i>·</i>
+        <span>Opt-in &amp; VSL</span><i>·</i>
+        <span>GoHighLevel</span><i>·</i>
+        <span>Email Marketing</span><i>·</i>
+        <span>Vercel &lt; 2s</span><i>·</i>
+        <span>Meta CAPI</span><i>·</i>
+        <span>Clarity</span><i>·</i>
+        <span>Webs en Código Puro</span><i>·</i>
+        <span>Guardia 24/7</span><i>·</i>
+        <span>Desde 190 €</span><i>·</i>
+      </div>
+    </div>
+
+    <section class="metrics-strip" aria-label="Resultados reales">
+      <div class="wrap">
+        <ul class="metrics" data-tarjetas>
+          <li><strong>+15.000&nbsp;$</strong><span>Lanzamiento Círculo Gold</span></li>
+          <li><strong>61&nbsp;%</strong><span>Visitas registradas</span></li>
+          <li><strong>+1.640</strong><span>Fichas · Menigar.com</span></li>
+          <li><strong>30/día</strong><span>Leads · LáminasPro</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== 01 · CASOS REALES (100 % VISUAL, CERO PÁRRAFOS) ==================== -->
+    <section class="section" id="casos" aria-labelledby="casos-title">
+      <div class="wrap">
+        <div class="section__bar">
+          <div>
+            <p class="eyebrow">01 · En producción</p>
+            <h2 class="h2" id="casos-title" data-lineas>Mira el trabajo real.</h2>
+          </div>
+
+          <div class="filters" role="group" aria-label="Filtrar casos" data-filtros>
+            <button type="button" class="filter is-on" data-filtro="todos" aria-pressed="true">Todos <span>5</span></button>
+            <button type="button" class="filter" data-filtro="lanzamientos" aria-pressed="false">Lanzamientos <span>2</span></button>
+            <button type="button" class="filter" data-filtro="empresas" aria-pressed="false">Empresas <span>3</span></button>
+          </div>
+        </div>
+
+        <div class="cases" data-casos>
+          <article class="case case--featured" data-cat="lanzamientos">
+            <a class="case__link" href="https://www.shenoaelreydel18k.com/" target="_blank" rel="noopener">
+              <div class="case__media">
+                <span class="case__badge">&lt; 2s en 4G</span>
+                <img src="assets/img/covers/mercado-invisible-960.webp" srcset="assets/img/covers/mercado-invisible-960.webp 960w, assets/img/covers/mercado-invisible-1600.webp 1600w" sizes="(min-width: 1024px) 580px, 84vw" width="1600" height="900" alt="El Mercado Invisible" fetchpriority="high" decoding="async">
+              </div>
+              <div class="case__body">
+                <div class="case__row">
+                  <h3>El Mercado Invisible</h3>
+                  <span class="case__arrow">↗</span>
                 </div>
+                <p>Opt-in, gracias, wizard, GHL, email y Meta CAPI.</p>
+                <ul class="tags"><li>Lanzamiento</li><li>GoHighLevel</li><li>Vercel</li></ul>
               </div>
-              <div class="obra__cabecera" data-flip-id="cabecera-tu-web">
-                <p class="obra__tipo">Tu negocio · Toda España</p>
-                <h3 class="obra__nombre">Tu próxima web</h3>
-              </div>
-              <div class="obra__detalle">
-                <p class="obra__desc">Cuéntame qué tienes hoy y te digo qué funciona, qué falla y qué haría yo. Sin compromiso.</p>
-                <p class="obra__dato obra__dato--texto"><span>Empieza con un diagnóstico gratis de tu web.</span></p>
-                <span class="obra__ir">Pedir diagnóstico por WhatsApp <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17"/><path d="M8 7h9v9"/></svg></span>
-              </div>
-              <span class="sr">(abre WhatsApp)</span>
             </a>
-          </li>
-        </ul>
-        <div class="galeria-puntos" data-puntos aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i></div>
-      </div>
-    </section>
+          </article>
 
-    <section class="seccion seccion--historia" id="sobre-mi" aria-labelledby="sobre-mi-titulo">
-      <div class="contenedor historia">
-        <header class="seccion__cabeza historia__cabeza">
-          <p class="etiqueta etiqueta--linea" data-revela>02 · Sobre mí</p>
-          <h2 class="titulo-2" id="sobre-mi-titulo" data-lineas>Aprendí por mi cuenta. Y&nbsp;aprendí vendiendo.</h2>
-        </header>
-        <div class="historia__cuerpo">
-          <p class="historia__relato" data-palabras>Empecé a los 16 años, de forma autodidacta, con pequeños proyectos propios para entender cómo funciona este mundo. El primer trabajo de desarrollo no llegó a la primera, así que seguí aprendiendo mientras trabajaba en la cosecha del campo, cargando y descargando camiones de noche, vendiendo coches en un concesionario y al frente de un local de hostelería.</p>
-          <p class="historia__cierre" data-revela>Esos trabajos me enseñaron lo que ningún tutorial explica: por qué alguien confía, duda o compra. Hoy lo aplico en cada web con fundamentos de marketing, para no limitarme a actualizar: propongo y potencio lo que ya tienes.</p>
-          <ol class="trayecto" aria-label="Mi trayecto" data-trayecto>
-            <li>Cosecha en el campo</li>
-            <li>Carga nocturna de camiones</li>
-            <li>Venta de coches</li>
-            <li>Hostelería</li>
-            <li class="trayecto__hoy">Desarrollo web <span>hoy</span></li>
-          </ol>
-          <p class="historia__base" data-revela><span class="punto" aria-hidden="true"></span>Trabajo en remoto para toda España desde Almería.</p>
+          <article class="case case--featured" data-cat="empresas">
+            <a class="case__link" href="https://menigar-taller-prototye.vercel.app/" target="_blank" rel="noopener">
+              <div class="case__media">
+                <span class="case__badge">+1.640 fichas</span>
+                <img src="assets/img/covers/menigar-960.webp" srcset="assets/img/covers/menigar-960.webp 960w, assets/img/covers/menigar-1600.webp 1600w" sizes="(min-width: 1024px) 580px, 84vw" width="1600" height="900" alt="Menigar" decoding="async">
+              </div>
+              <div class="case__body">
+                <div class="case__row">
+                  <h3>Menigar</h3>
+                  <span class="case__arrow">↗</span>
+                </div>
+                <p>Sustituye a menigar.com el 26 dic. Cero WordPress.</p>
+                <ul class="tags"><li>Empresarial</li><li>Buscador</li><li>SEO</li></ul>
+              </div>
+            </a>
+          </article>
+
+          <article class="case" data-cat="lanzamientos">
+            <a class="case__link" href="https://shenoa-bootcamp.vercel.app/" target="_blank" rel="noopener">
+              <div class="case__media">
+                <span class="case__badge">+15.000 $ · 61 %</span>
+                <img src="assets/img/covers/circulo-gold-960.webp" srcset="assets/img/covers/circulo-gold-960.webp 960w, assets/img/covers/circulo-gold-1600.webp 1600w" sizes="(min-width: 1024px) 380px, 84vw" width="1600" height="900" alt="Círculo Gold" loading="lazy" decoding="async">
+              </div>
+              <div class="case__body">
+                <div class="case__row">
+                  <h3>Círculo Gold</h3>
+                  <span class="case__arrow">↗</span>
+                </div>
+                <p>Embudo de registro y venta en código puro.</p>
+                <ul class="tags"><li>Lanzamiento</li><li>Vercel</li></ul>
+              </div>
+            </a>
+          </article>
+
+          <article class="case" data-cat="empresas">
+            <a class="case__link" href="https://laminaspro.com/" target="_blank" rel="noopener">
+              <div class="case__media">
+                <span class="case__badge">30 leads/día</span>
+                <img src="assets/img/covers/laminaspro-960.webp" srcset="assets/img/covers/laminaspro-960.webp 960w, assets/img/covers/laminaspro-1600.webp 1600w" sizes="(min-width: 1024px) 380px, 84vw" width="1600" height="900" alt="LáminasPro" loading="lazy" decoding="async">
+              </div>
+              <div class="case__body">
+                <div class="case__row">
+                  <h3>LáminasPro</h3>
+                  <span class="case__arrow">↗</span>
+                </div>
+                <p>Web a medida con SEO local y cierre por WhatsApp.</p>
+                <ul class="tags"><li>Servicios</li><li>SEO local</li></ul>
+              </div>
+            </a>
+          </article>
+
+          <article class="case" data-cat="empresas">
+            <a class="case__link" href="https://www.autoglassbox.com/" target="_blank" rel="noopener">
+              <div class="case__media">
+                <span class="case__badge">Corporativa</span>
+                <img src="assets/img/covers/autoglassbox-960.webp" srcset="assets/img/covers/autoglassbox-960.webp 960w, assets/img/covers/autoglassbox-1600.webp 1600w" sizes="(min-width: 1024px) 380px, 84vw" width="1600" height="900" alt="AutoglassBox" loading="lazy" decoding="async">
+              </div>
+              <div class="case__body">
+                <div class="case__row">
+                  <h3>AutoglassBox</h3>
+                  <span class="case__arrow">↗</span>
+                </div>
+                <p>Autoridad inmediata y presupuesto en 5 min.</p>
+                <ul class="tags"><li>Empresarial</li><li>WhatsApp</li></ul>
+              </div>
+            </a>
+          </article>
         </div>
+        <div class="cases-dots" data-casos-puntos aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i></div>
       </div>
     </section>
 
-    <section class="seccion" id="servicios" aria-labelledby="servicios-titulo">
-      <div class="contenedor">
-        <header class="seccion__cabeza">
-          <p class="etiqueta etiqueta--linea" data-revela>03 · Qué hago</p>
-          <h2 class="titulo-2" id="servicios-titulo" data-lineas>Lo que hago por tu negocio.</h2>
-        </header>
-        <ul class="servicios" data-tarjetas>
-          <li class="servicio servicio--destacado">
-            <span class="servicio__num" aria-hidden="true">01</span>
-            <h3>Webs para negocios locales</h3>
-            <p>Una web que te representa, aparece cuando te buscan en tu zona y convierte visitas en llamadas y mensajes de WhatsApp.</p>
-          </li>
-          <li class="servicio">
-            <span class="servicio__num" aria-hidden="true">02</span>
-            <h3>Landings de venta</h3>
-            <p>Páginas con un solo objetivo: vender un curso, llenar un evento o captar clientes.</p>
-          </li>
-          <li class="servicio">
-            <span class="servicio__num" aria-hidden="true">03</span>
-            <h3>Rediseño y optimización</h3>
-            <p>Pongo al día tu web: más rápida, clara en el móvil y con un mensaje que transmite confianza.</p>
-          </li>
-          <li class="servicio">
-            <span class="servicio__num" aria-hidden="true">04</span>
-            <h3>SEO local</h3>
-            <p>Que te encuentre quien busca lo que haces, donde lo haces.</p>
-          </li>
-          <li class="servicio">
-            <span class="servicio__num" aria-hidden="true">05</span>
-            <h3>Automatizaciones</h3>
-            <p>Respuestas, avisos y tareas que se hacen solas para que no se te escape ningún cliente.</p>
-          </li>
-          <li class="servicio">
-            <span class="servicio__num" aria-hidden="true">06</span>
-            <h3>Hosting y mantenimiento</h3>
-            <p>Alojamiento, cambios y copias de seguridad: tu web al día sin que tengas que pensar en ella.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="seccion" id="proceso" aria-labelledby="proceso-titulo">
-      <div class="contenedor proceso">
-        <div class="proceso__fijo">
-          <p class="etiqueta etiqueta--linea" data-revela>04 · Cómo lo hago</p>
-          <h2 class="titulo-2" id="proceso-titulo" data-lineas>Marketing primero. Código después.</h2>
-          <p class="seccion__intro" data-revela>No trabajo con plantillas: aplico fundamentos de marketing de ventas, y solo los que tu caso necesita.</p>
+    <!-- ==================== 02 · TARIFAS CON SWITCH DE FOCO (ESCANEABLE EN 3 SEGUNDOS) ==================== -->
+    <section class="section section--rule" id="tarifas" aria-labelledby="tarifas-title">
+      <div class="wrap">
+        <div class="section__bar">
+          <div>
+            <p class="eyebrow">02 · Tarifas cerradas</p>
+            <h2 class="h2" id="tarifas-title" data-lineas>Elige tu punto de partida.</h2>
+          </div>
+          <div class="focus-switch" role="group" aria-label="Destacar perfil de cliente" data-perfil-switch>
+            <button type="button" class="focus-btn is-on" data-focus="marketing" aria-pressed="true">Lanzamientos &amp; Agencias</button>
+            <button type="button" class="focus-btn" data-focus="empresa" aria-pressed="false">Empresas</button>
+          </div>
         </div>
-        <ol class="pasos" data-pasos>
-          <li class="paso">
-            <span class="paso__num">01</span>
-            <div><h3>Diagnóstico gratis</h3><p>Reviso tu web o tu punto de partida, tu competencia y cómo te buscan tus clientes. Te digo qué funciona y qué no.</p></div>
-          </li>
-          <li class="paso">
-            <span class="paso__num">02</span>
-            <div><h3>Propuesta</h3><p>Te explico qué haría y por qué: mensaje, estructura y llamadas a la acción. Con un presupuesto a medida.</p></div>
-          </li>
-          <li class="paso">
-            <span class="paso__num">03</span>
-            <div><h3>Diseño y desarrollo</h3><p>Diseño y programo tu web a medida, rápida y pensada primero para el móvil. Me apoyo en herramientas actuales, también de IA, para avanzar rápido sin perder el detalle.</p></div>
-          </li>
-          <li class="paso">
-            <span class="paso__num">04</span>
-            <div><h3>SEO y publicación</h3><p>La preparo para Google y para tu zona, para que te encuentren quienes ya te están buscando.</p></div>
-          </li>
-          <li class="paso">
-            <span class="paso__num">05</span>
-            <div><h3>Mantenimiento</h3><p>Después de publicar sigo ahí: hosting, cambios y mejoras para que tu web no se quede atrás.</p></div>
-          </li>
+
+        <div class="plans" data-plans data-tarjetas>
+          <article class="plan plan--featured" data-plan="marketing">
+            <div class="plan__top"><span class="plan__badge">Sprint Piloto · LATAM &amp; Colegas</span></div>
+            <h3>Ecosistema Lanzamiento</h3>
+            <p class="plan__price"><strong>Desde 190&nbsp;€</strong><span>190 – 400&nbsp;€ según conexiones</span></p>
+            <ul class="plan__list">
+              <li>Opt-in / VSL + Gracias en Vercel</li>
+              <li>GoHighLevel + Email + Meta CAPI</li>
+              <li>Guardia 24/7 en día de lanzamiento</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--block" data-abrir-cotizar="Ecosistema de lanzamiento (Opt-in / VSL + Gracias + GHL)">
+              <span>Cotizar lanzamiento</span>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+            </button>
+          </article>
+
+          <article class="plan" data-plan="empresa">
+            <div class="plan__top"><span class="plan__badge plan__badge--muted">Empresas</span></div>
+            <h3>Web Empresarial</h3>
+            <p class="plan__price"><strong>A medida</strong><span>Precio cerrado en 24&nbsp;h</span></p>
+            <ul class="plan__list">
+              <li>Web directa o catálogo grande</li>
+              <li>Código puro rápido sin WordPress</li>
+              <li>SEO técnico + captación WhatsApp</li>
+            </ul>
+            <button type="button" class="btn btn--secondary btn--block" data-abrir-cotizar="Web empresarial en código puro">
+              <span>Pedir presupuesto</span>
+            </button>
+          </article>
+
+          <article class="plan" data-plan="marketing">
+            <div class="plan__top"><span class="plan__badge plan__badge--muted">Recurrente · Agencias</span></div>
+            <h3>Partner &amp; Admin Web</h3>
+            <p class="plan__price"><strong>Mensual / Bolsa</strong><span>Tarifa preferente</span></p>
+            <ul class="plan__list">
+              <li>Cambios al vuelo + Vercel y DNS</li>
+              <li>Gestión de GHL, Email y tests A/B</li>
+              <li>Guardia 24/7 en fechas acordadas</li>
+            </ul>
+            <button type="button" class="btn btn--secondary btn--block" data-abrir-cotizar="Colaboración técnica / Admin para agencia">
+              <span>Explorar alianza</span>
+            </button>
+          </article>
+        </div>
+
+        <!-- Única línea discontinua de la web: proceso en 3 pasos ultra-cortos -->
+        <ol class="flow-steps" aria-label="Cómo trabajamos">
+          <li><span class="flow-steps__num">01</span><b>Brief en 30&nbsp;s</b></li>
+          <li><span class="flow-steps__num">02</span><b>Precio cerrado en 24&nbsp;h</b></li>
+          <li><span class="flow-steps__num">03</span><b>Entrega probada + 24/7</b></li>
         </ol>
       </div>
     </section>
 
-    <section class="seccion" id="resultados" aria-labelledby="resultados-titulo">
-      <div class="contenedor">
-        <header class="seccion__cabeza">
-          <p class="etiqueta etiqueta--linea" data-revela>05 · Resultados</p>
-          <h2 class="titulo-2" id="resultados-titulo" data-lineas>Números reales, contados tal cual.</h2>
-        </header>
-        <ul class="cifras" data-tarjetas>
-          <li class="cifra">
-            <p class="cifra__valor"><span data-cuenta="15000" data-prefijo="+" data-sufijo="&nbsp;$">+15.000&nbsp;$</span></p>
-            <p class="cifra__texto">vendidos en el lanzamiento de Círculo Gold.</p>
-          </li>
-          <li class="cifra">
-            <p class="cifra__valor"><span data-cuenta="61" data-sufijo="&nbsp;%">61&nbsp;%</span></p>
-            <p class="cifra__texto">de las visitas se registraron en ese mismo embudo.</p>
-          </li>
-          <li class="cifra">
-            <p class="cifra__valor"><span data-cuenta="30">30</span><small>/día</small></p>
-            <p class="cifra__texto">Hasta 30 contactos al día para LáminasPro, a los seis meses de publicarla.</p>
-          </li>
-        </ul>
-        <div class="beneficio" data-revela>
-          <p class="beneficio__titulo">Lo que ganan mis clientes: <em>autoridad y confianza</em>.</p>
-          <p class="beneficio__texto">Una web a la altura de tu negocio hace que te tomen en serio antes de la primera llamada. Y eso se nota en los mensajes que recibes.</p>
-        </div>
-      </div>
-    </section>
+    <!-- ==================== 03 · 3 VENTAJAS VISUALES + TARJETA COMPACTA DE AUTOR ==================== -->
+    <section class="section section--rule section--compact" id="ventajas" aria-labelledby="ventajas-title">
+      <div class="wrap">
+        <p class="eyebrow">03 · Por qué código puro</p>
+        <h2 class="h2" id="ventajas-title" data-lineas>Rápido, conectado y sin excusas.</h2>
 
-    <section class="seccion seccion--caso" id="soffia" aria-labelledby="soffia-titulo">
-      <div class="contenedor caso" data-caso>
-        <div class="caso__texto">
-          <p class="etiqueta etiqueta--linea" data-revela>06 · Caso extra · CoreOS</p>
-          <h2 class="titulo-2 titulo-2--caso" id="soffia-titulo" data-lineas>SoffIA: el sistema que atiende, agenda y valida pagos en una clínica.</h2>
-          <p class="caso__lead" data-revela>Reglas deterministas: el modelo propone, la base de datos decide. Atiende fuera de horario, cobra con enlace de pago y deriva a una persona cuando hace falta.</p>
-          <ul class="caso__cifras" data-tarjetas>
-            <li><strong>&lt;8&nbsp;s</strong><span>de respuesta</span></li>
-            <li><strong>25&nbsp;% → &lt;8&nbsp;%</strong><span>citas perdidas</span></li>
-            <li><strong>0,001&nbsp;$</strong><span>coste por reserva</span></li>
-          </ul>
-          <p class="caso__rol" data-revela>Mi parte: diseño del panel, frontend, flujos y prompts del asistente, y venta a clínicas.</p>
-          <p class="caso__credito" data-revela>Desarrollado junto a Alejandro Alvarado · <a href="https://www.roddcode.com/" target="_blank" rel="noopener">roddcode.com<span class="sr"> (se abre en una pestaña nueva)</span></a></p>
+        <div class="pillars" data-tarjetas>
+          <article class="pillar">
+            <span class="pillar__num">&lt; 2s</span>
+            <h3>Cero WordPress lento</h3>
+            <p>Código puro en Vercel para no perder visitas en móvil.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar__num">100 %</span>
+            <h3>Todo verificado</h3>
+            <p>GHL, SPF/DKIM, Meta CAPI y Clarity probados antes de lanzar.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar__num">24/7</span>
+            <h3>Trato directo</h3>
+            <p>Guardia acordada en tus fechas clave. Sin tickets ni intermediarios.</p>
+          </article>
         </div>
 
-        <figure class="movil" data-chat aria-label="Demostración: conversación por WhatsApp con el asistente de una clínica dental">
-          <div class="movil__marco">
-            <div class="movil__estado" aria-hidden="true"><span>22:47</span><span class="movil__iconos"><i></i><i></i><i></i></span></div>
-            <div class="movil__cabecera">
-              <span class="movil__avatar" aria-hidden="true">CD</span>
-              <span class="movil__quien">
-                <strong>Clínica dental</strong>
-                <span class="movil__linea"><span class="movil__enlinea"><span class="punto" aria-hidden="true"></span>en línea</span><span class="movil__escribe" aria-hidden="true">escribiendo…</span></span>
-              </span>
+        <div class="author-strip">
+          <div class="author-strip__id">
+            <img src="assets/img/brand/abraham-400.webp" alt="Abraham Mantilla" width="48" height="48" loading="lazy" decoding="async">
+            <div>
+              <strong>Abraham Mantilla</strong>
+              <span>Embudos, GoHighLevel y Código Puro · Almería (remoto)</span>
             </div>
-            <div class="movil__pantalla">
-              <ol class="chat" data-chat-lista>
-                <li class="msj msj--yo">Hola, ¿tenéis hueco el sábado para una limpieza?<span class="msj__hora">22:47 <i class="leido" aria-hidden="true"></i></span></li>
-                <li class="aviso">Fuera de horario · responde SoffIA</li>
-                <li class="msj msj--bot">¡Hola! Soy el asistente de la clínica. El sábado no abrimos, pero tengo el jueves a las 16:00 o el viernes a las 10:00. ¿Te viene bien alguno?<span class="msj__hora">22:47</span></li>
-                <li class="aviso">Agenda: sábado cerrado → 2 huecos reales</li>
-                <li class="msj msj--yo">El jueves a las 16:00<span class="msj__hora">22:48 <i class="leido" aria-hidden="true"></i></span></li>
-                <li class="msj msj--bot">Hecho. Para confirmar la cita, paga la señal en este enlace:<span class="msj__pago"><span class="msj__pago-icono" aria-hidden="true"></span>Pagar señal · Clínica dental</span><span class="msj__hora">22:48</span></li>
-                <li class="aviso">Reserva creada · pendiente de pago</li>
-                <li class="msj msj--yo">Pagado<span class="msj__hora">22:49 <i class="leido" aria-hidden="true"></i></span></li>
-                <li class="aviso">Pago validado en la base de datos</li>
-                <li class="msj msj--bot">Pago recibido. Tu cita queda confirmada: jueves a las 16:00, limpieza dental. Te escribo el día antes para recordártela.<span class="msj__hora">22:49</span></li>
-                <li class="confirmada"><span class="confirmada__check" aria-hidden="true"></span><span><strong>Cita confirmada</strong>Jueves 16:00 · Limpieza dental</span></li>
-                <li class="msj msj--yo">¿Me podéis hacer la factura a nombre de mi empresa?<span class="msj__hora">22:50 <i class="leido" aria-hidden="true"></i></span></li>
-                <li class="msj msj--bot">Eso lo lleva recepción. Te paso con una persona del equipo y te escribe mañana a primera hora.<span class="msj__hora">22:50</span></li>
-                <li class="aviso">Derivado a una persona</li>
-              </ol>
-            </div>
-            <div class="movil__barra" aria-hidden="true"><span>Mensaje</span><i></i></div>
           </div>
-          <figcaption class="movil__pie">Demostración con datos de ejemplo.</figcaption>
-        </figure>
+          <ul class="author-strip__meta" aria-label="Cobertura">
+            <li>ES · CO · MX · MIA</li>
+            <li>Respuesta &lt; 24&nbsp;h</li>
+            <li><a href="tel:+34643389239">+34 643 389 239</a></li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section class="seccion seccion--final" id="contacto" aria-labelledby="contacto-titulo">
-      <div class="aurora aurora--final" aria-hidden="true"><div class="aurora__cielo"><span></span><span></span></div></div>
-      <div class="contenedor final">
-        <p class="etiqueta" data-revela>Tu próxima web</p>
-        <h2 class="final__titulo" id="contacto-titulo" data-revela>¿Hablamos de la tuya?</h2>
-        <p class="final__texto" data-revela>Te hago un diagnóstico gratis: qué funciona, qué falla y qué haría yo para que tu web esté a la altura de tu negocio.</p>
-        <div class="final__acciones" data-revela>
-          <a class="boton boton--claro boton--grande" href="https://wa.me/34643389239?text=Hola%20Abraham%2C%20me%20gustar%C3%ADa%20un%20diagn%C3%B3stico%20gratis%20de%20mi%20web." target="_blank" rel="noopener">
-            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
-            <span>Pedir diagnóstico gratis</span>
-            <span class="sr">(abre WhatsApp)</span>
-          </a>
-          <a class="final__telefono" href="tel:+34643389239">+34 643 389 239</a>
+    <!-- ==================== 04 · 3 FAQ RELÁMPAGO ==================== -->
+    <section class="section section--rule section--compact" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-wrap">
+        <p class="eyebrow">04 · Dudas rápidas</p>
+        <h2 class="h2" id="faq-title" data-lineas>Al grano.</h2>
+
+        <div class="faq" data-faq>
+          <details class="faq__item" open>
+            <summary>¿Qué incluye el pack desde 190&nbsp;€?</summary>
+            <div class="faq__body"><p>Landing Opt-in o VSL + página de gracias en Vercel, formulario conectado a GoHighLevel y tracking base. Con email marketing completo o varias páginas: 190–400&nbsp;€ cerrados.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>¿Por qué código puro en vez de WordPress o ClickFunnels?</summary>
+            <div class="faq__body"><p>Carga en menos de 2&nbsp;s en móvil, no se cae por plugins, quita cuotas mensuales altas y deja el tracking exacto listo para tu equipo.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>¿Cómo funciona la guardia 24/7 en España y LATAM?</summary>
+            <div class="faq__body"><p>La cerramos para tus fechas críticas (apertura, directo o cierre de carrito) en tu huso horario para resolver ajustes en minutos.</p></div>
+          </details>
         </div>
-        <p class="final__nota" data-revela>Por WhatsApp y sin compromiso.</p>
+      </div>
+    </section>
+
+    <!-- ==================== CIERRE DE 1 FRASE ==================== -->
+    <section class="section section--rule closing" id="contacto" aria-labelledby="closing-title">
+      <div class="wrap closing__inner">
+        <h2 class="closing__title" id="closing-title" data-lineas>¿Lanzamos tu proyecto esta semana?</h2>
+        <div class="closing__actions">
+          <button type="button" class="btn btn--primary" data-abrir-cotizar>
+            <span>Cotizar en 30&nbsp;s</span>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+          </button>
+          <a class="btn btn--secondary" href="https://wa.me/34643389239?text=Hola%20Abraham%2C%20vengo%20de%20tu%20portafolio%20y%20quiero%20hablar%20sobre%20un%20proyecto." target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span>WhatsApp directo</span>
+          </a>
+        </div>
+        <div class="closing__direct">
+          <a href="tel:+34643389239">+34 643 389 239</a>
+          <span aria-hidden="true">·</span>
+          <a href="mailto:amantiell.sd@gmail.com">amantiell.sd@gmail.com</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="pie">
-    <div class="contenedor pie__fila">
-      <p><strong>Abraham Mantilla</strong> · Desarrollo web</p>
-      <p>Almería · Para toda España</p>
-      <p>© <span data-anio>2026</span></p>
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <p><strong>Abraham Mantilla</strong> · Embudos, GHL y código puro</p>
+      <p>España &amp; LATAM · © <span data-anio>2026</span></p>
     </div>
   </footer>
+
+  <!-- ==================== MODAL COTIZADOR (<dialog> NATIVO) ==================== -->
+  <dialog class="modal" id="cotizar-modal" aria-labelledby="modal-title" data-modal>
+    <div class="modal__box">
+      <div class="modal__head">
+        <div>
+          <p class="modal__kicker">Cotizador · 30 segundos</p>
+          <h2 class="sr" id="modal-title">Cotizar proyecto con Abraham Mantilla</h2>
+        </div>
+        <button type="button" class="modal__close" data-cerrar-modal aria-label="Cerrar cotizador">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18"/><path d="M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <form class="wiz" id="form-cotizar" data-wiz data-clarity-mask="true" novalidate>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="wiz__top">
+          <button type="button" class="wiz__back" data-wiz-back hidden>← Atrás</button>
+          <div class="wiz__bar" aria-hidden="true"><i data-wiz-fill></i></div>
+          <span class="wiz__step" data-wiz-label>Paso 1 de 4</span>
+        </div>
+
+        <fieldset class="wiz__pane is-paso" data-paso="1">
+          <legend>¿Qué necesitas montar?</legend>
+          <div class="wiz__opts">
+            <label class="wiz__opt"><input type="radio" name="servicio" value="Ecosistema de lanzamiento (Opt-in / VSL + Gracias + GHL)"><span class="wiz__dot"></span><span><b>Ecosistema de lanzamiento</b><small>Opt-in / VSL + GHL + CAPI · Desde 190 €</small></span></label>
+            <label class="wiz__opt"><input type="radio" name="servicio" value="Conexiones GoHighLevel y Email Marketing"><span class="wiz__dot"></span><span><b>GoHighLevel y Email Marketing</b><small>Webhooks, SPF/DKIM y secuencias</small></span></label>
+            <label class="wiz__opt"><input type="radio" name="servicio" value="Web empresarial en código puro"><span class="wiz__dot"></span><span><b>Web empresarial en código puro</b><small>Web directa o catálogo grande</small></span></label>
+            <label class="wiz__opt"><input type="radio" name="servicio" value="Colaboración técnica / Admin para agencia"><span class="wiz__dot"></span><span><b>Partner técnico / Agencia</b><small>Admin web, Vercel y guardia 24/7</small></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="wiz__pane" data-paso="2" hidden>
+          <legend>¿Para cuándo?</legend>
+          <div class="wiz__opts">
+            <label class="wiz__opt"><input type="radio" name="plazo" value="Esta semana (urgente)"><span class="wiz__dot"></span><span><b>Esta semana</b><small>Arranque inmediato</small></span></label>
+            <label class="wiz__opt"><input type="radio" name="plazo" value="En 2–3 semanas"><span class="wiz__dot"></span><span><b>En 2–3 semanas</b><small>Próximo lanzamiento</small></span></label>
+            <label class="wiz__opt"><input type="radio" name="plazo" value="Sin prisa / explorando"><span class="wiz__dot"></span><span><b>Explorando</b><small>Planificando</small></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="wiz__pane" data-paso="3" hidden>
+          <legend>¿Desde qué mercado?</legend>
+          <div class="wiz__opts">
+            <label class="wiz__opt"><input type="radio" name="mercado" value="Colombia / LATAM"><span class="wiz__dot"></span><span><b>Colombia / LATAM</b><small>Sprint piloto desde 190 €</small></span></label>
+            <label class="wiz__opt"><input type="radio" name="mercado" value="España"><span class="wiz__dot"></span><span><b>España</b><small>Remoto · Almería</small></span></label>
+            <label class="wiz__opt"><input type="radio" name="mercado" value="EE. UU. / Internacional"><span class="wiz__dot"></span><span><b>EE. UU. / Internacional</b><small>Multizona</small></span></label>
+          </div>
+        </fieldset>
+
+        <div class="wiz__pane" data-paso="4" hidden>
+          <label class="wiz__q" for="wiz-nombre">¿Cómo te llamas?</label>
+          <input class="wiz__input" id="wiz-nombre" name="nombre" type="text" placeholder="Tu nombre o agencia" autocomplete="name" required>
+          <p class="wiz__err" data-wiz-err hidden>Escribe tu nombre para abrir WhatsApp.</p>
+          <button type="submit" class="btn btn--primary btn--block">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span>Enviar por WhatsApp</span>
+          </button>
+        </div>
+
+        <p class="wiz__note">Sin compromiso · Te respondo hoy por WhatsApp con precio cerrado.</p>
+      </form>
+    </div>
+  </dialog>
 
   <script src="assets/js/main.js" defer></script>
   <script src="assets/vendor/gsap.min.js" defer></script>
   <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
-  <script src="assets/vendor/Flip.min.js" defer></script>
   <script src="assets/vendor/SplitText.min.js" defer></script>
   <script src="assets/vendor/lenis.min.js" defer></script>
   <script src="assets/js/flow.js" defer></script>
