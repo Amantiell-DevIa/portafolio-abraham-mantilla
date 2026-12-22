@@ -1,24 +1,70 @@
 # Portafolio · Abraham Mantilla
 
-Web personal de una sola página: quién soy, qué hago, cómo lo hago, resultados, la galería de proyectos, el caso extra de SoffIA (CoreOS) y la llamada final «Tu próxima web». Español de España, pensada para dueños de negocio.
+Web personal de una página. Vende dos cosas: funnels de lanzamiento (opt-in, thank you page, GoHighLevel y email) y webs de empresa en código puro. El público son equipos de lanzamiento y colegas de marketing de España y LATAM, que casi siempre llegan por un enlace de WhatsApp en el móvil, y empresas que quieren una web seria.
 
-Es HTML, CSS y JS sin compilación. Todo se sirve desde el propio sitio, también las fuentes y las librerías: no se pide nada a Google ni a otros CDN (mejor para el RGPD y más rápido).
+HTML, CSS y JS sin compilación y sin librerías. Todo se sirve desde el propio sitio, también la fuente.
+
+La idea, los colores y los límites de diseño están en [CONCEPTO.md](CONCEPTO.md). Lo que falta, en [PENDIENTES.md](PENDIENTES.md).
 
 ## Estructura
 
 ```
-index.html                 contenido completo de la página
-assets/css/style.css       base: la página se ve entera sin JS y con movimiento reducido
-assets/css/flow.css        capa de movimiento (todo cuelga de .flow-on)
-assets/js/main.js          cabecera, auroras, pausas fuera de la vista, galería «escenario» y puntos del carrusel
-assets/js/flow.js          GSAP + ScrollTrigger + SplitText + Lenis (solo si cargan y no hay movimiento reducido)
-assets/vendor/             gsap 3.15.0 (gsap, ScrollTrigger, Flip, SplitText) y lenis 1.3.4
-assets/fonts/              Instrument Serif (normal y cursiva), Geist y Geist Mono, subconjunto latino
-assets/img/covers/         portadas: {id}-1600/960.webp (16:9, escritorio) y {id}-m-720/480.webp (3:4, móvil)
-assets/img/aurora/         texturas de aurora esmeralda (generadas con la skill)
-assets/img/brand/          favicon, apple-touch-icon y og.jpg (1200 × 630)
-vercel.json                cabeceras de seguridad y caché
+index.html              la página entera: se lee completa sin JS y con movimiento reducido
+legal.html              aviso legal y privacidad (en producción, /legal)
+assets/css/style.css    tokens oscuro/claro y todos los estilos
+assets/js/main.js       tema, perfil, hero, casos, hoja de precio y cotizador
+assets/fonts/           Geist variable, subconjunto latino
+assets/img/webs/        pantallas de los casos: {slug}-1-{720,960,1280} (portada) y {slug}-resto-{…} (las demás, en tira)
+assets/img/brand/       foto (abraham-96 en la cabecera, abraham-400 en «Hablas siempre conmigo»), og-ruta.jpg (vista previa al compartir), favicon-am.png y apple-touch-am.png
+vercel.json             cabeceras de seguridad, caché y URL sin .html
 ```
+
+## Cómo funciona
+
+- **El titular es el funnel (hero).** El punto de «leads.» es un lead: cae al opt-in, escribe su nombre, pasa por la thank you page, GoHighLevel y el email, se convierte en una notificación de venta y vuelve al titular como punto final de «ventas.». La palabra «ventas» se va llenando en cada parada. En «Empresa» el recorrido es Google, web, ficha y WhatsApp, y el titular pasa a «Entran visitas. Salen clientes.». Arranca solo una vez y dura unos 8 segundos.
+- **El opt-in funciona de verdad.** Quien escribe su nombre lo ve crecer en el titular («Entra Marta. Sale una venta.») y hace el recorrido. El botón de la banda dice en cada momento lo que hace: Pruébalo, Ver demo, Saltar, Ahora tú o Repetir.
+- **Modo escritura en el móvil.** Al tocar el campo se recogen el subtítulo y los botones (clase `escribe` en `<html>`) para que el teclado no tape ni el titular ni el campo. Al cerrarlo, vuelve todo a su sitio.
+- **Un solo perfil.** «Lanzamiento / Empresa» se elige en el hero o en las tarifas y cambia las dos cosas, también el titular y el botón principal.
+- **El nombre vuelve.** Lo que se escribe en el opt-in aparece en el cierre («Marta, ¿lanzamos esta semana?») y en el cotizador. No se guarda ni se envía.
+- **Casos.** Salen en el orden del HTML; las dos primeras tarjetas son las grandes (El Mercado Invisible y Menigar). Cada web pasa sus propias pantallas al bajar por la página o al poner el ratón encima. En móvil es un carrusel.
+- **Hoja de precio.** Los extras discontinuos se vuelven sólidos al elegirlos y viajan al mensaje de WhatsApp.
+- **Cotizador.** Cuatro pasos y abre WhatsApp con el mensaje escrito. En el último, el botón va pegado al campo y el mensaje debajo: así, en el móvil, el teclado no lo tapa. Sin JS, los mismos botones abren WhatsApp directamente.
+
+## Cambiar cosas
+
+| Qué | Dónde |
+| --- | --- |
+| Precio y lista de lo que incluye | `index.html`, `data-hoja="lanzamiento"`. El rango con extras (190–400 €) está en `initHoja()`, en `main.js` |
+| Extras | `index.html`, `.sheet__add`: el `value` es lo que se lee en WhatsApp |
+| Preguntas del cotizador | `index.html`, `<dialog>`: cada `value` es lo que se lee en WhatsApp |
+| Titular, estados y botón del hero | `main.js`, constante `MODO`. El titular y los textos iniciales están también en `index.html`: cambia los dos sitios |
+| Pantallas del recorrido | `index.html`, `data-recorrido`. `data-ancla` marca dónde aterriza el lead en cada pantalla |
+| Ritmo del recorrido | `main.js`: `pausas` (lo que se detiene en cada parada, en ms) y `CARGA` (cuánto se llena la palabra) |
+| Las palabras «ventas» y «clientes» del titular | `index.html`, `.sells`. Van como texto y, además, como trazo dibujado (la versión discontinua), para que Google lea el titular una sola vez. Si cambias la palabra, hay que volver a dibujar el trazo: contornos de Geist 680 en milésimas de em, con la línea base en 858 y el espaciado de −0,055 em |
+| Tamaño del titular | Lo calcula `ajustar()` con el ancho real de las letras. Si cambias la frase, actualiza en `style.css` los anchos de partida: 11.72 (una línea) y 5.88 (dos líneas) |
+| Vista previa al compartir | `assets/img/brand/og-ruta.jpg`, 1200 × 630. Es una captura del propio hero terminado |
+| Barras de velocidad | `index.html`, `.bars`: cambia `--v` y el número a la vez |
+| Colores | `style.css`, los dos bloques de tokens del principio |
+
+El Mercado Invisible se enseña en su modo claro (22 dic 2026). Para repetir la captura, pulsa «Claro» en la propia web y exporta con `quality=90`: con 78, los fondos claros se ven a cuadros.
+
+### Añadir un caso
+
+1. Captura 3 o 4 pantallas de la web a 1440 × 900 (que no se lean matrículas, teléfonos ni datos de personas).
+2. Exporta la portada y la tira con las demás:
+
+```python
+from PIL import Image
+slug, fotos = 'nueva-web', ['1.png', '2.png', '3.png']
+ims = [Image.open(f).convert('RGB').resize((1280, 800), Image.LANCZOS) for f in fotos]
+tira = Image.new('RGB', (1280, 800 * (len(ims) - 1)))
+for i, im in enumerate(ims[1:]): tira.paste(im, (0, 800 * i))
+for nombre, im in (('1', ims[0]), ('resto', tira)):
+    for w in (720, 960, 1280):
+        im.resize((w, im.height * w // 1280), Image.LANCZOS).save(f'assets/img/webs/{slug}-{nombre}-{w}.webp', quality=78, method=6)
+```
+
+3. Copia un `<article class="case">` y cambia `data-cat`, `data-visor` (el slug), `data-pantallas` (el total, con la portada), el enlace, la cifra, el nombre y la línea (8 palabras como mucho).
 
 ## Verlo en local
 
@@ -28,65 +74,37 @@ python3 -m http.server 4380 --directory ~/Documents/PORTAFOLIO
 
 Y abre http://127.0.0.1:4380.
 
-## Publicar en Vercel
+## Publicar
 
-Con la CLI (la primera vez te pedirá iniciar sesión):
+Vercel publica solo cada vez que se sube un commit a la rama `main`. No hay entorno de pruebas intermedio: lo que se sube a `main` es lo que ve la gente.
 
-```bash
-npx vercel --prod
-```
-
-O sube la carpeta a un repositorio de GitHub e impórtalo en vercel.com: no hace falta configurar nada, es un sitio estático.
-
-Antes de publicar, revisa [PENDIENTES.md](PENDIENTES.md): permisos de los clientes, textos legales y dominio.
-
-## Cómo funciona la galería
-
-- **Escritorio con ratón (≥ 1024 px):** modo «escenario». La obra elegida ocupa la fila de arriba y las demás se colocan debajo en su orden. Al pasar el cursor por una portada, pasa a grande con una animación Flip y la anterior vuelve a la fila. Clic: abre la web en una pestaña nueva.
-  - Solo reacciona a un movimiento real del ratón (90 ms de intención). Hacer scroll con el cursor quieto no reordena nada.
-  - La obra que queda bajo el cursor tras un cambio no se activa hasta que el cursor sale de ella, para que no rebote.
-  - Con Tab, la obra enfocada pasa a escena e Intro abre la web.
-- **Móvil y tableta:** carrusel deslizable con scroll-snap y puntos. Cada portada es solo un enlace.
-- **Sin JS:** carrusel (móvil) o rejilla de dos columnas (escritorio), con toda la información.
-
-La obra que sale en escena al cargar es la que lleva `is-activa` en el HTML (ahora LáminasPro).
-
-### Añadir o cambiar un proyecto
-
-1. Copia un `<li class="obra">` en `index.html` y cambia `data-obra`, los `data-flip-id` (deben ser únicos), el enlace, los textos y las imágenes.
-2. Portadas: captura la web a 1440 × 900 y 390 × 844. Exporta 16:9 a 1600 y 960 px y 3:4 a 720 y 480 px en WebP (calidad 80).
-3. Con más de cuatro obras en la fila, cambia `repeat(4, …)` en `.galeria.is-escenario` de `style.css`.
-
-## Tu foto
-
-El medallón del héroe tiene el hueco preparado. Cuando tengas la foto (cuadrada, ≥ 800 px, WebP), añádela dentro de `.medallon`:
-
-```html
-<img class="medallon__foto" src="assets/img/brand/abraham.webp" alt="Abraham Mantilla" width="800" height="800">
-```
-
-Quita entonces `aria-hidden="true"` del `.medallon`, porque la foto sí es contenido. El monograma «AM» se oculta solo.
-
-## WhatsApp
-
-Cada botón abre WhatsApp (+34 643 389 239) con un mensaje distinto, para que sepas de dónde llega cada contacto:
-
-- cabecera, héroe y cierre: «Hola Abraham, me gustaría un diagnóstico gratis de mi web.»
-- tarjeta «Tu próxima web»: «Hola Abraham, vengo de tu portafolio y quiero mi próxima web.»
-
-## Verificación (20 de octubre de 2026)
-
-Medido con Chrome sin interfaz y las herramientas de la skill `mejora-landing-verificada`:
+## Verificación (22 de diciembre de 2026)
 
 | Prueba | Resultado |
 | --- | --- |
-| Consola y red | 0 errores y 0 respuestas 4xx/5xx en todos los escenarios |
-| Desbordamiento horizontal | 0 px en escritorio, móvil, movimiento reducido y sin librerías |
-| Contraste (fondo sólido) | 0 fallos AA en 1366, 390 y movimiento reducido |
-| Contraste sobre la aurora animada | AA en el peor momento (12 s de calentamiento, 4 momentos). Único aviso «puntual»: el subrayado esmeralda bajo «a su altura» (p5 = 13,4:1) |
-| Encuadre del medallón | descentrado ≤ 0,5 px y 43–44 % de aire en 1366, 900 y 390 |
-| Aurora | 0 repintados; en pausa fuera de la vista; ~+11 ms/s de hilo principal |
-| Galería | 5/5 cambios correctos, sin rebote, sin saltos de scroll; Tab funciona |
-| Carrusel móvil | 4/4 deslizamientos avanzan una tarjeta; los puntos la siguen |
-| Peso y LCP (móvil, Slow 4G) | primera vista 384 KB; página entera 445 KB; LCP 2,24 s |
-| Peso y LCP (escritorio, Slow 4G) | 532 KB; LCP 2,22 s |
+| Funciones, con ratón, dedo y teclado reales | 117 de 117: hero, perfil, filtros, cotizador, teclado, tema, sin JS y movimiento reducido |
+| Consola y red | 0 errores |
+| Lo que lee Google | un solo `h1`, titulares en orden, todas las imágenes con texto alternativo y medidas, ninguna ancla rota |
+| Desbordamiento | 0 px en 14 anchos, de 320 a 2560 px |
+| La banda no salta | misma altura en 14 anchos con nombres de 1 a 18 letras |
+| Fluidez del hero | 60 fps y ningún fotograma de más de 25 ms, también con el procesador frenado ×4 |
+| Contraste | AA en 32 estados (dos temas, móvil y escritorio, con el cotizador abierto y la página legal). Durante la animación del hero, el peor momento es 5,0:1 |
+| Safari de escritorio (WebKit) | 8 cargas del hero a 390 y 1440 px, en los dos temas y con nombre propio: 0 errores |
+| Safari de iPhone (iPhone 17 simulado, iOS 27.2) | los dos perfiles con el dedo: escribir con el teclado, cerrarlo sin enviar, enviar, deslizar y llegar al último paso del cotizador con el nombre puesto. El salto a WhatsApp se probó con el hero anterior |
+| Primera vista en móvil | 247 KB y 12 peticiones (antes, 462 KB y 18) |
+| LCP en móvil con 4G lento | 1,6 s en tres cargas (antes, 1,7 s) |
+| Texto | 342 palabras a la vista (antes, 416) |
+
+### De dónde salen las barras de velocidad
+
+LCP medido el 22 de diciembre de 2026 en Chrome, a 390 px, con 4G rápido (165 ms y 9 Mbps) y el procesador frenado ×4. Tres cargas por web; la página enseña la peor.
+
+| Web | 4G rápido, tres cargas (ms) | 4G lento, una carga (ms) |
+| --- | --- | --- |
+| Menigar | 1000 · 904 · 972 | 2592 |
+| El Mercado Invisible | 1288 · 904 · 840 | 1552 |
+| Círculo Gold | 1448 · 1064 · 948 | 2644 |
+| LáminasPro | 1452 · 904 · 896 | 3228 |
+| AutoglassBox | 1464 · 876 · 832 | 2384 |
+
+Con 4G lento, tres de las cinco pasan de los 2,5 s que recomienda Google. Por eso el texto dice siempre con qué red se midió.

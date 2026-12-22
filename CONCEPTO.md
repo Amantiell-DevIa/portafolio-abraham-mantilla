@@ -1,53 +1,67 @@
 # Concepto de diseño
 
-## Punto de partida (respuestas del cuestionario)
+## Qué vende y a quién
 
-- **Marca personal:** Abraham Mantilla, en remoto para toda España desde Almería. Mercado: España.
-- **Tono:** premium y sobrio. La IA se menciona con sutileza (en el paso 3 del proceso).
-- **Foco:** webs para negocios locales. Cliente ideal: dueños de empresa o negocio.
-- **Lo que gana el cliente:** autoridad y confianza.
-- **Titular:** «Tu negocio merece una web a su altura.»
-- **Galería:** «Escenario» en escritorio (grande arriba, fila debajo) y carrusel en móvil. Portadas fijas.
-- **Fondo y color:** oscuro sobrio con acento esmeralda. Movimiento: 4 sobre 5.
-- **Precios:** solo presupuesto. Entrada: diagnóstico gratis por WhatsApp.
-- **Cifras:** se cuentan tal cual. Círculo Gold vendió más de 15.000 USD y el 61 % de las visitas se registró. LáminasPro llegó a 30 contactos diarios a los 6 meses.
+- **Propuesta:** «Entran leads. Salen ventas.» Lo de en medio lo monta Abraham: un sistema de lanzamiento entero (opt-in, thank you page, GoHighLevel, email) o una web de empresa a medida, con precio cerrado en 24 h y desde 190 €.
+- **Público principal:** equipos de lanzamiento, infoproductores y colegas de marketing digital de España y LATAM. Conocen la jerga y llegan desde el móvil por un enlace de WhatsApp.
+- **Público secundario:** empresas que quieren una web seria.
+- **Qué necesitan ver:** que el sistema funciona, trabajo real, el precio y una forma rápida de escribir. En ese orden está la página.
 
-## Color con intención
+## La idea
+
+**Quien entra es el lead.** En vez de explicar el servicio, la página lo hace con la visita: escribe su nombre, se ve entrar en el CRM, recibe el email y acaba en una venta.
+
+**El titular es el funnel.** Las dos frases son la entrada y la salida; la banda de debajo, lo de en medio. Un solo punto las une: es el final de «leads.», recorre el sistema y termina siendo el final de «ventas.». Así el titular no describe la demo: la protagoniza.
+
+**Lo discontinuo es lo que falta; lo continuo, lo que ya funciona.** Esa regla solo la usan cuatro piezas:
+
+1. la palabra «ventas» (o «clientes»), que se llena mientras el lead avanza;
+2. la línea del funnel, entre pantallas;
+3. los extras de la hoja de precio, que se vuelven sólidos al elegirlos;
+4. el avance: el borde de la cabecera y la barra del cotizador.
+
+Los botones y las tarjetas normales no llevan línea discontinua.
+
+## Color
 
 | Color | Papel |
 | --- | --- |
-| Casi negro `#0b0d0c` (con un matiz verde) | Fondo único de toda la página, sin costuras entre secciones |
-| Marfil `#ece8df` | Texto y **acción**: es el único color de botón |
-| Esmeralda `#1f8a65` / `#5bcb9f` / `#9fe3c5` | **Lo que funciona**: resultados medidos, sistemas vivos («en línea», avisos de SoffIA), el aro de marca y la luz con la que la página empieza (aurora del héroe) y termina (aurora del cierre) |
-
-El esmeralda nunca va en los botones. En el caso SoffIA coincide con el verde de WhatsApp, y eso refuerza el «sistema vivo».
+| Negro `#08070a` / hueso `#f8f7f5` | Fondo de cada tema |
+| Borgoña `#3c0a1f`–`#7d193b` (en claro, rosado `#efdde2`) | Superficie: la banda del funnel y el cierre. Nunca texto rosa |
+| Turquesa `#14dce8` | Solo lo que está vivo (el lead y la venta) y lo que se pulsa. En claro el botón es borgoña `#6b132e` y el lead, turquesa oscuro `#087683` |
+| Papel `#f8f5f3` | La hoja de precio, el cotizador y las pantallas del funnel |
 
 ## Tipografía
 
-- **Instrument Serif:** titulares, nombres de proyecto, relato y cifras. Aporta la parte editorial y premium.
-- **Geist:** texto de lectura.
-- **Geist Mono:** etiquetas, numeración y datos. Es el guiño de desarrollador, usado con mesura.
+Geist y nada más. Jerarquía por tamaño y peso: titulares a 640–680 con el espaciado cerrado y texto a 400.
+
+## Límites (de tu guía de diseño)
+
+- De 300 a 450 palabras a la vista; titular de 4 a 7 palabras; líneas de caso de 8 como mucho.
+- Cada cifra aparece una vez y con su contexto. Nada de contadores animados.
+- El hero enseña el mecanismo propio; las capturas de clientes salen solo en los casos.
+- Los términos del oficio van en inglés cuando el sector los usa así: opt-in, thank you page, lead, funnel, tag, workflow. El resto, en español neutro (España y LATAM).
+- El precio cabe en una pantalla de 1440 × 900.
+- Tema claro propio, sin bloques oscuros sueltos.
+- Nada inventado: ni testimonios, ni cifras, ni servicios de Ads.
 
 ## Estructura
 
-1. **Héroe:** titular, propuesta, CTA de diagnóstico y dos pruebas. A la derecha, el medallón «AM» con el aro esmeralda (hueco para la foto).
-2. **Proyectos (01):** galería «escenario» con LáminasPro, Círculo Gold, AutoglassBox, Menigar y «Tu próxima web».
-3. **Sobre mí (02):** «Aprendí por mi cuenta. Y aprendí vendiendo.» El relato se ilumina palabra a palabra y después viene el trayecto de oficios.
-4. **Qué hago (03):** seis servicios; «Webs para negocios locales» va marcado como especialidad.
-5. **Cómo lo hago (04):** «Marketing primero. Código después.» Cinco pasos con una línea de progreso.
-6. **Resultados (05):** tres cifras reales con contador y el beneficio, «autoridad y confianza».
-7. **Caso extra (06), SoffIA · CoreOS:** caso de estudio con métricas y un chat de WhatsApp que se escribe con el scroll. Los avisos del sistema muestran «el modelo propone, la base de datos decide».
-8. **Cierre:** «¿Hablamos de la tuya?», con el CTA de WhatsApp y la aurora de vuelta.
+1. **Hero:** titular, oferta con precio, dos botones, la prueba de Círculo Gold y el funnel funcionando.
+2. **Casos:** cinco webs reales, cada una con un dato.
+3. **Tarifas:** la hoja de precio con extras, los tres pasos y la opción de administrar webs.
+4. **Velocidad:** tiempos medidos de esas cinco webs, y quién las hace.
+5. **Dudas:** cuatro, abiertas de una en una.
+6. **Cierre:** «¿Lanzamos esta semana?», con el nombre si se escribió en el opt-in.
 
-## Movimiento (4/5)
+## Movimiento
 
-- **Héroe en profundidad:** la aurora va lenta, el emblema a media velocidad y el texto rápido. El scroll suma giro al aro.
-- **Titulares:** suben línea a línea desde su máscara (SplitText).
-- **Galería:** las portadas vuelan entre la escena y la fila con Flip.
-- **Relato:** se ilumina palabra a palabra con el scroll.
-- **Trayecto y proceso:** líneas que se llenan con el scroll; el paso en curso se enciende y los demás se atenúan al 72 %, sin bajar de AA.
-- **Cifras:** cuentan hasta su valor una sola vez.
-- **SoffIA:** el teléfono queda fijo (en escritorio, con el texto) y la conversación avanza con el scroll.
-- **Ambiente:** aurora esmeralda en el héroe y el cierre. Solo `transform` y `opacity`, en pausa fuera de la vista.
+Un momento protagonista (el lead que cruza el hero, unos 8 segundos y una sola vez) y el resto discreto: entradas cortas, webs que pasan de pantalla y barras que crecen una vez. No hay animaciones en bucle ni librerías. Con movimiento reducido o sin JS, todo se ve terminado y quieto.
 
-Sin JS, sin librerías o con movimiento reducido, la página se ve completa y quieta. La capa solo se enciende con `.flow-on`.
+## Qué cambió el 22 de diciembre de 2026
+
+- **Hero nuevo:** «Entran leads. Salen ventas.» sustituye a «Embudos rápidos. Webs que venden.». La historia ya no se para en el email: termina en una venta. La mejor prueba (+15.000 $ y 61 % de opt-in) sube al hero y, en el móvil, la demo se ve sin bajar.
+- Fuera la cinta en movimiento, la tira de cifras, los brillos y las tarjetas de borde discontinuo: repetían datos y daban aire de plantilla.
+- La oferta de «carga en menos de 2 s» pasó a tiempos medidos, con la red indicada.
+- Fuera GSAP, ScrollTrigger, SplitText y Lenis: el navegador hace lo mismo y la primera vista pesa la mitad.
+- Vista previa de WhatsApp e iconos rehechos: los anteriores eran de versiones descartadas.
